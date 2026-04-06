@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="反种族歧视声明 —— 拒绝双重标准，捍卫平等尊严。针对种族主义言论的有力回应。">
+    <title>反种族歧视声明 · 停止仇恨与虚伪</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0c10;
+            background-image: radial-gradient(circle at 10% 20%, rgba(180, 50, 50, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+            font-family: 'Segoe UI', 'Roboto', 'Inter', system-ui, -apple-system, 'Helvetica Neue', sans-serif;
+            color: #ececec;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1.5rem;
+        }
+
+        /* 主容器 */
+        .container {
+            max-width: 980px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* 装饰背景元素 - 象征打破偏见 */
+        .bg-symbol {
+            position: fixed;
+            font-size: 18vw;
+            opacity: 0.03;
+            bottom: 0;
+            right: 0;
+            pointer-events: none;
+            z-index: 0;
+            user-select: none;
+            font-weight: 900;
+        }
+
+        /* 卡片主体 */
+        .statement-card {
+            position: relative;
+            z-index: 2;
+            background: rgba(15, 17, 22, 0.85);
+            backdrop-filter: blur(2px);
+            border-radius: 2rem;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(230, 70, 70, 0.2);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(220, 70, 70, 0.3);
+        }
+
+        /* 头部徽章 */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #c2412c20;
+            backdrop-filter: blur(4px);
+            padding: 0.4rem 1rem;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.3px;
+            border-left: 3px solid #e34d3a;
+            margin-bottom: 1.5rem;
+            color: #ffb4a2;
+        }
+
+        .badge i {
+            font-style: normal;
+            font-size: 1.1rem;
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #fff, #e2583e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #b9b9c5;
+            border-left: 3px solid #e34d3a;
+            padding-left: 1rem;
+            margin: 1rem 0 2rem 0;
+            font-weight: 400;
+        }
+
+        /* 核心文本区 — 保留原始换行和格式 */
+        .racism-response {
+            background: #101217;
+            border-radius: 1.5rem;
+            padding: 1.8rem;
+            margin: 1.2rem 0 2rem 0;
+            border: 1px solid #2c2f3a;
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.3), 0 8px 20px -8px rgba(0,0,0,0.4);
+            transition: 0.2s;
+        }
+
+        .response-text {
+            font-family: 'Segoe UI', 'Roboto', 'Fira Code', monospace;
+            font-size: 1.05rem;
+            line-height: 1.65;
+            white-space: pre-wrap;
+            word-break: break-word;
+            color: #f1f1ef;
+            font-weight: 450;
+            letter-spacing: 0.01em;
+        }
+
+        /* 引用样式增强 */
+        .response-text q, .response-text em {
+            font-style: italic;
+            color: #ffb77c;
+        }
+
+        /* 装饰分割线 */
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: #e34d3a;
+            margin: 1rem 0 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        /* 额外声明 footer */
+        .footer-note {
+            margin-top: 2.2rem;
+            padding-top: 1.2rem;
+            border-top: 1px dashed #2c2f3a;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.85rem;
+            color: #9ca3af;
+        }
+
+        .solidarity {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: rgba(227, 77, 58, 0.12);
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+        }
+
+        .solidarity span {
+            font-weight: 600;
+            color: #ff917a;
+        }
+
+        .btn-copy {
+            background: none;
+            border: 1px solid #4b5563;
+            color: #ccc;
+            padding: 0.3rem 0.9rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-copy:hover {
+            background: #e34d3a30;
+            border-color: #e34d3a;
+            color: #ffaa8f;
+        }
+
+        /* 响应式 */
+        @media (max-width: 680px) {
+            body {
+                padding: 1rem;
+            }
+            .statement-card {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.7rem;
+            }
+            .response-text {
+                font-size: 0.95rem;
+                line-height: 1.55;
+            }
+            .badge {
+                font-size: 0.75rem;
+            }
+        }
+
+        /* 装饰性动效 */
+        @keyframes subtlePulse {
+            0% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        .activist-icon {
+            font-size: 2.8rem;
+            filter: drop-shadow(0 0 4px #e34d3a);
+            animation: subtlePulse 2s infinite alternate;
+        }
+
+        .flex-icon {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        a, .fake-link {
+            color: #ff9472;
+            text-decoration: none;
+            border-bottom: 1px dotted #e34d3a;
+        }
+
+        a:hover {
+            color: #ffbb99;
+        }
+
+        /* 拳头emoji装饰 */
+        .fist-marker {
+            font-size: 1.3rem;
+            display: inline-block;
+            margin-right: 0.4rem;
+        }
+
+        /* 引用块内高亮某些词 */
+        .highlight {
+            color: #ffa36b;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+<div class="bg-symbol">✊🏿✊🏽✊🏻</div>
+<div class="container">
+    <div class="statement-card">
+        <div class="flex-icon">
+            <div class="activist-icon">✊🏾</div>
+            <div class="badge">
+                <i>⚡ #NO_RACISM</i> <span style="margin:0 6px">|</span> <i>停止双重标准 · 拒绝伪善</i>
+            </div>
+        </div>
+
+        <h1>反种族主义声明<br><span style="font-size: 1.4rem; background: none; color: #dbd9e6;">Anti-Racism Statement</span></h1>
+        <div class="subhead">
+            针对种族主义仇恨与「选择性动物保护」虚伪立场的直接回应<br>
+            —— 平等不容践踏，真相不可歪曲
+        </div>
+        <div class="divider"></div>
+
+        <!-- 核心文本: 用户提供的完整反歧视内容，保留原始引号及换行 -->
+        <div class="racism-response">
+            <div class="response-text">
+"If you're just some broke, uneducated loser buzzing around like a filthy fly every time you hear a Chinese person speak, spewing racist bullshit, here's what I gotta say:
+'Where's your outrage when your American daddy eats horse meat and whale meat? Where are the documentaries when you Texans are munching on rattlesnakes and raccoons? Hypocritical piece of shit, fuck off.
+I'm not interested in your racist garbage. How much of your 'concern' about Chinese people eating dogs is actually about animal welfare, and how much is just you desperate to feel superior to someone?
+If you actually want to learn about animal protection in China, I can recommend some NGOs. If you're just here to stroke your fragile ego, don't waste your daddy's time.'"
+            </div>
+        </div>
+
+        <!-- 补充立场宣言，呼应反种族歧视并增加教育意义 -->
+        <div style="margin: 0.5rem 0 0.5rem 0; display: flex; gap: 0.8rem; flex-wrap: wrap;">
+            <span style="background:#1f212e; padding:0.2rem 0.8rem; border-radius: 30px; font-size:0.75rem;">✊ 反种族歧视 · 拒绝伪善的道德优越感</span>
+            <span style="background:#1f212e; padding:0.2rem 0.8rem; border-radius: 30px; font-size:0.75rem;">🌍 中国动物保护NGO真实存在 · 欢迎真诚探讨</span>
+        </div>
+
+        <!-- 装饰说明及额外参考信息 -->
+        <div class="footer-note">
+            <div class="solidarity">
+                <span>✊🏾  solidarity · 平等与尊重</span>
+                <span>⚡ 反对任何形式的种族主义</span>
+            </div>
+            <button class="btn-copy" id="copyBtn" aria-label="复制声明文本">📋 复制声明</button>
+        </div>
+        <div style="margin-top: 1rem; font-size: 0.7rem; text-align: right; color: #6f788b;">
+            <i>「真正的动物关怀不应沦为种族歧视的遮羞布」</i>
+        </div>
+    </div>
+
+    <!-- 额外脚注，强化反种族主义主题并提供资源提醒 -->
+    <div style="text-align: center; margin-top: 2rem; font-size: 0.75rem; color: #6a6f82; max-width: 780px; margin-left: auto; margin-right: auto;">
+        <p>⚠️ 本页面旨在反对种族主义、文化偏见和双重标准。若你因种族或国籍感到被攻击，请记住：你的尊严无需他人定义。<br>
+        🕊️ 真正的动物福祉讨论应当基于事实，而不是污名化任何民族。如有兴趣了解中国动物保护组织，欢迎通过正规渠道获取信息。</p>
+        <p style="margin-top: 8px;">—— 反歧视永远是进行时 ——</p>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // 获取声明文本内容（保留原始格式）
+        const responseDiv = document.querySelector('.response-text');
+        let originalText = "";
+        if (responseDiv) {
+            // 获取纯文本内容，保留换行与标点
+            originalText = responseDiv.innerText || responseDiv.textContent;
+        }
+
+        // 复制按钮功能
+        const copyBtn = document.getElementById('copyBtn');
+        if (copyBtn && originalText) {
+            copyBtn.addEventListener('click', async () => {
+                try {
+                    await navigator.clipboard.writeText(originalText);
+                    // 临时反馈
+                    const originalTextBtn = copyBtn.innerHTML;
+                    copyBtn.innerHTML = '✓ 已复制声明';
+                    copyBtn.style.background = '#2b4f3c30';
+                    copyBtn.style.borderColor = '#77dd77';
+                    setTimeout(() => {
+                        copyBtn.innerHTML = originalTextBtn;
+                        copyBtn.style.background = '';
+                        copyBtn.style.borderColor = '';
+                    }, 1800);
+                } catch (err) {
+                    alert('无法自动复制，请手动选择文本');
+                }
+            });
+        } else if (copyBtn) {
+            copyBtn.addEventListener('click', () => {
+                alert('文本内容加载中，可手动选择上方文字复制');
+            });
+        }
+
+        // 可选：在控制台输出反歧视口号（极简仪式感）
+        console.log("%c✊ 反对种族歧视 | 平等无例外", "color: #e2583e; font-size: 16px; font-weight: bold;");
+        console.log("%c本页面回应针对中国人群体的种族主义及虚伪道德批判", "color: #b9b9c5");
+    })();
+</script>
+</body>
+</html>
